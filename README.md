@@ -2,7 +2,7 @@
 
 An AI-powered test and assessment platform. Companies and individuals can create tests, share them with candidates and review the results.
 
-Live: https://skillbridge.com.tr
+> This repository holds an earlier version of SkillBridge. The live product at https://skillbridge.com.tr has since moved to a different codebase, which is private.
 
 ## Features
 
